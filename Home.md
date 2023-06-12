@@ -8,4 +8,4 @@ ___
 This small wiki serves as a helpful resource for people who want to Contribute to the mod or compile versions of Aequus. The pages can be a tad informal since this is mostly written for my friends who wanna help out with this hobby project.
 
 ## Informative pages
-- [Compiling the mod yourself through this repository!](Compiling Aequus)
+- [Compiling the mod yourself through this repository!](Mod Compiling)
